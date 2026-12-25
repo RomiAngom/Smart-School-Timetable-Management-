@@ -1,0 +1,31 @@
+<!-- ... existing code ... -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart School Timetable Management</title>
+  <style>
+<!-- ... existing code ... -->
+        <div class="brand-text">
+          <h1 id="hdr-school-name">Smart School Timetable Management</h1>
+          <p id="hdr-school-sub">Boarding &amp; Day-Boarding Home • Wangkhei, Imphal East Manipur • #7005917124</p>
+        </div>
+      </div>
+<!-- ... existing code ... -->
+  <!-- Footer -->
+  <footer class="app-footer no-print">
+    <div>© <span id="foot-year"></span> Smart School Timetable Management — Wangkhei, Imphal East Manipur</div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+<!-- ... existing code ... -->
+  <script>
+    document.getElementById('foot-year').textContent = new Date().getFullYear();
+
+    const STORAGE_KEY = 'nest_timetable_v7';
+    const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+<!-- ... existing code ... -->
+    function getDefaultState() {
+      return {
+        settings: {
+          schoolName: 'Smart School Timetable Management',
+          tagline: 'Boarding & Day-Boarding Home',
+          address: 'Wangkhei, Imphal East Manipur',
+          phone: '7005917124',
+          startTime: '08:30',
+<!-- ... existing code ... -->
